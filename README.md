@@ -7,16 +7,16 @@ integration.
 ## Development Environment
 
 - Ubuntu Linux 24.04 LTS
-- C Programming Language
+- C11 Programming Standard
 - GCC Compiler
 - GDB Debugger
 - Git and GitHub
 
-## Projects
+## Engineering Projects
 
 | Project | Description | Status |
 |---|---|---|
-| 01 | Statistical Data Analysis | In Progress |
+| 01 | [Statistical Data Analysis](01-statistical-analysis/) | Completed (v1.0) |
 | 02 | Sensor Data Processing | Planned |
 | 03 | Memory Management | Planned |
 | 04 | Bitwise Operations | Planned |
@@ -24,7 +24,7 @@ integration.
 
 ## Author
 
-Adebullah Mujaddidi
+**Adebullah Mujaddidi**
 
 Electrical Engineering
 
