@@ -1,0 +1,31 @@
+# Embedded C Fundamentals
+
+A collection of C programming projects focused on embedded
+systems, digital signal processing, and hardware-software
+integration.
+
+## Development Environment
+
+- Ubuntu Linux 24.04 LTS
+- C Programming Language
+- GCC Compiler
+- GDB Debugger
+- Git and GitHub
+
+## Projects
+
+| Project | Description | Status |
+|---|---|---|
+| 01 | Statistical Data Analysis | In Progress |
+| 02 | Sensor Data Processing | Planned |
+| 03 | Memory Management | Planned |
+| 04 | Bitwise Operations | Planned |
+| 05 | Digital Filtering | Planned |
+
+## Author
+
+Adebullah Mujaddidi
+
+Electrical Engineering
+
+University of California, Irvine

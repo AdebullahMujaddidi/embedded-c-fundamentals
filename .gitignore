@@ -1,0 +1,15 @@
+# Compiled executables
+statistics
+*.out
+*.exe
+
+# Object files
+*.o
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# Build directories
+build/
