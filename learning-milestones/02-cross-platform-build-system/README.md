@@ -1,4 +1,4 @@
-# Milestone 02 - Cross-Platform Embedded Build System
+# Cross-Platform Build System
 
 ## Overview
 
