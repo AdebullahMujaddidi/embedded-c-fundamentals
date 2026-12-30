@@ -37,3 +37,7 @@ integration.
 Electrical Engineering
 
 University of California, Irvine
+
+## AI assistance
+
+AI assisted with selected example code, tests and documentation.
