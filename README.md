@@ -28,6 +28,7 @@ integration.
 |---|---|---|
 | 01 | C Programming and Statistical Analysis | Completed |
 | 02 | [Cross-Platform Embedded Build System](cross-platform-build-system/) | Completed |
+| 03 | [Memory and Data Conversion](memory-and-data-conversion/) | Completed |
 
 ## Author
 
