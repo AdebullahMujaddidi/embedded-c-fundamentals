@@ -1,45 +1,38 @@
 # Cross-Platform Build System
 
-## Overview
+A GNU Make build system for compiling C applications on Linux and
+cross-compiling for the MSP432 ARM Cortex-M4 microcontroller.
 
-Developed and tested a command-line build system supporting native
-HOST compilation and ARM Cortex-M4 MSP432 cross-compilation.
+## Implementation
 
-## Technologies
+The Makefile selects the compiler, source files, header directories,
+and linker settings based on the target platform.
 
-- C99
-- GNU GCC
-- GNU Make
-- ARM Embedded GCC
-- GNU Binutils
-- Ubuntu Linux
-- Git
+Individual build targets generate preprocessed files, assembly code,
+object files, dependencies, ELF executables, and linker maps.
 
-## Technical Achievements
+## Development
 
-- Platform-specific compiler and linker configuration
-- Native and cross-compilation
-- Preprocessor and assembly generation
-- Object compilation and dependency tracking
-- ELF executable generation
-- Linker scripts and memory maps
-- Executable disassembly using objdump
-- Automated platform switching
-- Build artifact cleanup
+During ARM compilation, GCC reported register-handling issues in
+the interrupt routines. I addressed this by applying the
+-mgeneral-regs-only flag to the affected source file.
 
-## Engineering Challenges
+Another issue appeared when switching between HOST and MSP432.
+Make reused previously compiled object files, resulting in an
+executable format error. I added platform tracking so changes in
+the target architecture trigger a rebuild.
 
-Resolved interrupt-handler compatibility issues with newer ARM
-GCC toolchains and addressed architecture switching problems
-caused by previously generated object files.
+## Testing
 
-## Validation
+- Compiled and executed the native Linux application.
+- Cross-compiled and linked the MSP432 application.
+- Inspected ELF executable architecture and memory usage.
+- Generated assembly, dependency files, and linker maps.
 
-- HOST compilation and execution successful
-- MSP432 compilation and linking successful during development
-- Executable architecture verified
-- HOST executable disassembly verified
+## Tools
+
+C99, GCC, GNU Make, ARM Embedded GCC, GNU Binutils, Linux, Git.
 
 ## Status
 
-Completed - December 2026
+Completed December 2026.
