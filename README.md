@@ -22,6 +22,13 @@ integration.
 | 04 | Bitwise Operations | Planned |
 | 05 | Digital Filtering | Planned |
 
+## Learning Milestones
+
+| Milestone | Description | Status |
+|---|---|---|
+| 01 | C Programming and Statistical Analysis | Completed |
+| 02 | [Cross-Platform Embedded Build System](learning-milestones/02-cross-platform-build-system/) | Completed |
+
 ## Author
 
 **Adebullah Mujaddidi**
