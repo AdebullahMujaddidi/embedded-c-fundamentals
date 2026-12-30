@@ -27,7 +27,7 @@ integration.
 | Milestone | Description | Status |
 |---|---|---|
 | 01 | C Programming and Statistical Analysis | Completed |
-| 02 | [Cross-Platform Embedded Build System](learning-milestones/02-cross-platform-build-system/) | Completed |
+| 02 | [Cross-Platform Embedded Build System](cross-platform-build-system/) | Completed |
 
 ## Author
 
