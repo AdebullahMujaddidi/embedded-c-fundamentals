@@ -43,6 +43,3 @@ C99, GCC, ARM Embedded GCC, GNU Make, Linux, Git.
 Completed as part of the University of Colorado Boulder's
 Introduction to Embedded Systems Software and Development
 Environments course.
-
-This page documents the implementation and testing.
-Graded assessment source files are kept private.
