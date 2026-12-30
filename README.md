@@ -17,7 +17,7 @@ integration.
 | Project | Description | Status |
 |---|---|---|
 | 01 | [Statistical Data Analysis](01-statistical-analysis/) | Completed (v1.0) |
-| 02 | Sensor Data Processing | Planned |
+| 02 | [Sensor Data Processing](02-sensor-data-processing/) | Completed (v1.0) |
 | 03 | Memory Management | Planned |
 | 04 | Bitwise Operations | Planned |
 | 05 | Digital Filtering | Planned |
